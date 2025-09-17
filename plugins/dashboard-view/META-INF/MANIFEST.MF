@@ -1,0 +1,26 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 17
+Specification-Title: Dashboard View
+Specification-Version: 0.0
+Implementation-Title: Dashboard View
+Implementation-Version: 2.537.v5132851f6ca_f
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: dashboard-view
+Short-Name: dashboard-view
+Long-Name: Dashboard View
+Url: https://github.com/jenkinsci/dashboard-view-plugin
+Plugin-Version: 2.537.v5132851f6ca_f
+Hudson-Version: 2.479.3
+Jenkins-Version: 2.479.3
+Plugin-Dependencies: ionicons-api:88.va_4187cb_eddf1,junit:1335.v6b_a_a_
+ e18534e1,matrix-project:849.v0cd64ed7e531;resolution:=optional
+Plugin-Developers: Tobias Gruetzmacher:TobiX:tobias-git@23.gs
+Plugin-License-Name: MIT License
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/dashboard-vie
+ w-plugin.git
+Plugin-ScmTag: 5132851f6caffaa817d91879ca664e130b36686e
+Plugin-ScmUrl: https://github.com/jenkinsci/dashboard-view-plugin
+Implementation-Build: 5132851f6caffaa817d91879ca664e130b36686e
+
